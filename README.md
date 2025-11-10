@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Matheus Sanches, tenho 27 anos e sou natural do Paraná. Sou estudante de Análise e Desenvolvimento de Sistemas com conhecimento em programação utilizando JavaScript, Python, HTML5 e CSS. Tenho atuação prática no desenvolvimento de sistemas e na aplicação de boas práticas de código, além de conhecimento em edição multimídia, incluindo ferramentas como Adobe Premiere, Photoshop e Sony Vegas. Meu foco é criar soluções eficientes e escaláveis, integrando tecnologia e inovação.
+Me chamo Matheus Sanches, tenho 27 anos. Sou estudante de Análise e Desenvolvimento de Sistemas com conhecimento em programação utilizando JavaScript, Python, HTML5 e CSS. Tenho atuação prática no desenvolvimento de sistemas e na aplicação de boas práticas de código, além de conhecimento em edição multimídia, incluindo ferramentas como Adobe Premiere, Photoshop e Sony Vegas. Meu foco é criar soluções eficientes e escaláveis, integrando tecnologia e inovação.
 
 <p align="left">
         <a href="https://github.com/matheuslsanches?tab=repositories&sort=stargazers">
